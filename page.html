@@ -1,0 +1,161 @@
+<!doctype html> 
+<html lang="en">
+<head>
+
+  <title>NADA | PORTFOLIO </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div>
+    <h1>NADAs portfolio</h1>
+
+    <div>
+        <a class="welcome">WELCOME TO MY PORTFOLIO</a>
+        <p class="tagline">Turning ideas into digital experiences</p>
+
+        <nav>
+            <h3>My space</h3>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+</div>
+
+<section id="home">
+    <div class="hero-text">
+        <h1>Well , hello there!</h1>
+        <h2>Im NADA.</h2>
+
+        <p class="intro">
+            I'm Nada, a Computer Science student<br>
+            Patient with learning and always curious to discover new things
+        </p>
+
+        <img src="./nada.jpeg.jpg" alt="NADA's portrait">
+    </div>
+</section>
+
+<section id="about">
+    <h1>HELLO!</h1>
+    <h2>About Me</h2>
+
+    <div class="about-text">
+        <p>Hello! My name is Nada, and I'm a second-year Computer Science student in saad dahleb university.</p>
+
+        <p>I`m a member of scientific club called ITC where i can learn and share with other members</p>
+
+        <p>I enjoy learning new things, exploring technology, and turning creative ideas into reality.</p>
+
+        <p>Beyond the world of technology, I love taking pictures and filming anything beautiful.</p>
+
+        <p>I also love travelling, discovering new places, experiencing different cultures, and collecting beautiful memories along the way.</p>
+
+        <p>I'm always curious, eager to grow, and excited to discover what I can create next.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h1>HELLO! here are my skills</h1>
+
+    <div class="skills-text">
+        <div class="skill-row">
+            <span>C Language & Algorithmics</span>
+            <span>Intermediate</span>
+        </div>
+
+        <div class="skill-row">
+            <span>HTML</span>
+            <span>Beginner</span>
+        </div>
+
+        <div class="skill-row">
+            <span>CSS</span>
+            <span>Beginner</span>
+        </div>
+
+        <div class="skill-row">
+            <span>Java</span>
+            <span>Beginner</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h1>My Projects</h1>
+    <p class="projects-intro">My first step into web development</p>
+
+    <div class="projects-container">
+        <div class="project-card">
+            <h2>My Personal Portfolio</h2>
+
+            <p>
+                My first personal website, designed to introduce myself,
+                showcase my skills and share my journey in web development.
+            </p>
+
+            <span>HTML • CSS • JavaScript</span>
+        </div>
+    </div>
+</section>
+<section id="contact">
+  <p><h1>contact me !</h1></p>
+<div class="contact-links">
+
+    <a href="https://wa.me/213557248212" target="_blank">
+        <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">
+        WhatsApp
+    </a>
+
+    <a href="https://t.me/+213557248212" target="_blank">
+        <img src="https://cdn.simpleicons.org/telegram/229ED9" alt="Telegram">
+        Telegram
+    </a>
+
+    <a href="https://github.com/nadabacha87-sys" target="_blank">
+        <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub">
+        GitHub
+    </a>
+</section>
+</div>
+
+<script>
+const sections = document.querySelectorAll("section");
+const links = document.querySelectorAll(".nav-links a");
+
+function showSection(id) {
+
+    sections.forEach(section => {
+        section.style.display = "none";
+    });
+
+    const selectedSection = document.getElementById(id);
+
+    if (selectedSection) {
+        selectedSection.style.display = "block";
+    }
+}
+
+showSection("home");
+
+links.forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        let id = this.getAttribute("href").substring(1);
+
+        showSection(id);
+    });
+});
+</script>
+</body>
+</html>
+
+  
+  
